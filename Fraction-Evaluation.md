@@ -5,7 +5,7 @@ the defined distribution of each variant (as a percentage). This works by hashin
 the given data point, converting it into an int in the range [0, 99]. Whichever range this int falls in decides which variant
 is selected. As hashing is deterministic we can be sure to get the same result every time for the same data point.
 
-<u>Example</u>
+## Example
 
 Flags defined as such:
 
