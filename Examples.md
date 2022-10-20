@@ -4,13 +4,13 @@ Learn to the basics of flagd by running the sample configuration on your own sys
 
 ## Setup
 
-1. Download sample flag configurations:
+1. Download sample flag configuration:
 
     ```shell
     curl https://raw.githubusercontent.com/open-feature/flagd/main/config/samples/example_flags.json -o example_flags.json
     ```
 
-1. Run one of the following commands based on how flag was installed:
+1. Run one of the following commands, depending on how [[flagd was installed|Home]]:
    - binary:
 
     ```shell
