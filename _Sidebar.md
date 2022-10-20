@@ -4,6 +4,7 @@
 * [[ Feature Flag Configurations ]]
   * [[ Fraction Evaluation ]]
   * [[ Reusable Targeting Rules ]]
+* [[ systemd Service ]]
 
 ### Examples
 * [[ Examples using cURL ]]
