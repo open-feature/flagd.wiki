@@ -92,6 +92,7 @@ The [JSON Logic playground](https://jsonlogic.com/play.html) is a great way to e
 
 <details>
   <summary>Click here to see how this targeting rule would look in the JSON Logic playground.</summary>
+
 1. Open the [JSON Logic playground](https://jsonlogic.com/play.html) in your favorite browser
 1. Add the follow JSON as the `Rule`:
 
