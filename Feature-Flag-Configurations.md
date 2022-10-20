@@ -8,7 +8,7 @@ Sample configurations can be found at https://github.com/open-feature/flagd/tree
 
 ### State
 
-`state` is **required** property. Validate states are "ENABLED" or "DISABLED". When the state is set to "DISABLED", FlagD will behave like the flag doesn't exist.
+`state` is **required** property. Validate states are "ENABLED" or "DISABLED". When the state is set to "DISABLED", flagd will behave like the flag doesn't exist.
 
 Example:
 
