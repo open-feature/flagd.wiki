@@ -73,7 +73,7 @@ Result:
 {"value":"1","reason":"DEFAULT","variant":"one"}
 ```
 
-[Why is this `int` response a `string`?](./docs/http_int_response.md)
+[[ Why is this int response a string | HTTP(S)-Service-Integer-Response-Behavior ]]
 <br />
 <br />
 
