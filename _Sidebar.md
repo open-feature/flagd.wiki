@@ -1,7 +1,7 @@
-* [Home][home]
-* [Options][options]
-* [Feature Flag Configuration][Feature-Flag-Configurations]
+* [[ 🏠Home | Home ]]
+* [[ Examples | Examples ]]
+* [[ Options | Options ]]
+* [[ Feature Flag Configuration | Feature-Flag-Configurations ]]
+  * [[ Fraction Evaluation | Fraction-Evaluation ]]
+  * [[ Reusable Targeting Rules | Reusable-Targeting-Rules ]]
 
-[home]: https://github.com/open-feature/flagd/wiki/Home
-[options]: https://github.com/open-feature/flagd/wiki/Options
-[Feature-Flag-Configurations]: https://github.com/open-feature/flagd/wiki/Feature-Flag-Configurations
