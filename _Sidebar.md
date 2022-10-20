@@ -1,7 +1,13 @@
-* [[ 🏠Home | Home ]]
-* [[ Examples | Examples ]]
+## Usage
+* [[ Install | Home ]]
 * [[ Options | Options ]]
-* [[ Feature Flag Configuration | Feature-Flag-Configurations ]]
-  * [[ Fraction Evaluation | Fraction-Evaluation ]]
-  * [[ Reusable Targeting Rules | Reusable-Targeting-Rules ]]
+* [[ Feature Flag Configurations ]]
+  * [[ Fraction Evaluation ]]
+  * [[ Reusable Targeting Rules ]]
+
+## Examples
+* [[ Examples using cURL ]]
+
+## Help
+  * [[ Int returning string | HTTP(S)-Service-Integer-Response-Behavior ]]
 
