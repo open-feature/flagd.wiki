@@ -2,7 +2,7 @@
 * [[ Install | Home ]]
 * [[ Options | Options ]]
 * [[ Feature Flag Configurations ]]
-  * [[ Fraction Evaluation ]]
+  * [[ Fractional Evaluation ]]
   * [[ Reusable Targeting Rules ]]
 * [[ systemd Service ]]
 
