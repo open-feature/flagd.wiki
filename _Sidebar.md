@@ -11,4 +11,5 @@
 
 ### Help
   * [[ Int returning string | HTTP(S)-Service-Integer-Response-Behavior ]]
+  * [[ Omitted value from response | Omitted value from response ]]
 
