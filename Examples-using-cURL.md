@@ -20,7 +20,7 @@ Learn to the basics of flagd by running the sample configuration on your own sys
    - Docker:
 
     ```shell
-    docker run -p 8013:8013 -v $(pwd)/:/etc/flagd/ -it ghcr.io/open-feature/flagd:latest start --uri /etc/flagd/example_flags.json
+    docker run -p 8013:8013 -v $(pwd)/:/etc/flagd/ -it --pull=always ghcr.io/open-feature/flagd:latest start --uri file:./etc/flagd/example_flags.json
     ```
 
 1. Changes made in `example_flags.json` will immediately take affect. Go ahead, give a shot!
