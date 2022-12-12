@@ -1,4 +1,4 @@
-> [DEPRECATED] Active documentation can be found [here](https://github.com/open-feature/flagd/blob/main/docs/README.md)
+> [DEPRECATED] Active documentation can be found [here](https://github.com/open-feature/flagd/tree/main/docs)
 
 ## Getting started
 
