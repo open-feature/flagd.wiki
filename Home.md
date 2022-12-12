@@ -1,3 +1,5 @@
+> [DEPRECATED] Active documentation can be found [here](https://github.com/open-feature/open-feature-operator/blob/main/docs/README.md)
+
 ## Getting started
 
 There are many ways to get started with flagd. Choose the method that best serves your requirements to get started.
