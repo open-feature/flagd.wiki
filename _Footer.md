@@ -1,0 +1,1 @@
+> [DEPRECATED] Active documentation can be found [here](https://github.com/open-feature/flagd/tree/main/docs)
